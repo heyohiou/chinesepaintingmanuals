@@ -1,0 +1,26 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://example.org/iiif/collection/ten-bamboo",
+  "type": "Collection",
+  "label": {
+    "zh-Hant": [
+      "《十竹齋書畫譜》展覽專用合集"
+    ]
+  },
+  "summary": {
+    "zh-Hant": [
+      "此 IIIF 合集收錄劍橋大學圖書館所藏《十竹齋書畫譜》十二冊數位影像，供 Mirador 等 IIIF 閱覽器作線上展覽與教學使用。"
+    ]
+  },
+  "items": [
+    {
+      "id": "https://cudl.lib.cam.ac.uk/iiif/PR-FH-00910-00083-00098",
+      "type": "Manifest",
+      "label": {
+        "zh-Hant": [
+          "十竹齋書畫譜（十二冊）· 劍橋大學圖書館"
+        ]
+      }
+    }
+  ]
+}
